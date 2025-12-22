@@ -1,0 +1,22 @@
+.body{
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.log{
+    display: flex;
+    justify-content: center;
+}
+
+.user{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.pass{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}

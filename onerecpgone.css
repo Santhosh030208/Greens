@@ -1,0 +1,161 @@
+/* .hello{
+    color: blueviolet;
+    font-size: 48px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 600px;
+}
+
+.hi{
+    color: indianred;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 100px;
+    margin-left: 610px;
+}
+
+.sample{
+    border: 2px solid black;
+    font-size: 30px;
+    color: aqua ;
+    width: 250px;
+    margin-left: 590px;
+    padding: 5px;
+    background-color: brown;
+} */
+
+.ws{
+    background-color: white;
+}
+
+.left{
+    background-color: #4284F3;
+    height: 100vh;
+    color: #FFFFFF;
+}
+
+.leftcontent{
+    margin-left: 139px;
+    margin-top: 156px;
+}
+
+.wt{
+    font-size: 56px;
+}
+
+.logo{
+    height: 59px;
+}
+
+.nh{
+    margin-top: 100px;
+    height: 134px;
+    margin-left: 5px;
+}
+
+.myp{
+    margin-left: 6px;
+    height: 57px;
+    width: 415px;
+    font-size: 38px;
+}
+
+.rightcontent{
+    margin-left: 120px;
+    margin-top: 171px;
+}
+
+.si{
+    font-family: 'poppins', sans-serif;
+}
+
+.para{
+    color: #A6A6A6;
+    font-family: 'poppins', sans-serif;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+}
+
+.eabox{
+    margin-top: 40px;
+    border: #D5D5D5;
+    border-width: 0.4px;
+}
+
+.ea{
+    color: #A6A6A6;
+    font-size: 16px;
+    width: 103px;
+    height: 19px;
+}
+
+.pasbox{
+    border: #D5D5D5;
+    border-width: 0.4px;
+}
+
+.pas{
+    color: #A6A6A6;
+    margin-top: 10px;
+}
+
+.pass{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.rmtext{
+    size: 15px;
+    font-family: 'roboto', sans-serif;
+}
+
+.fp{
+    size: 15px;
+    font-family: 'roboto', sans-serif;
+    color: #4284F3;
+}
+
+.buttons{
+    width: 75%;
+    display: flex;
+    margin-top: 40px;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.sib{
+    background-color: #4284F3;
+    color: #FFFFFF;
+    width: 45%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.sub{
+    width: 45%;
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+}
+
+/* .hw {
+    display: flex;
+    gap: 60px;
+    justify-content: space-around;
+    background-color: aqua;
+    padding: 10px;
+} */
+
+/* .hw_new{
+    display: flex;
+    justify-content: space-around;
+    background-color: blueviolet;
+    padding: 10px;
+    flex-direction: column;
+    height: 90vh;
+    width: 80px;
+} */

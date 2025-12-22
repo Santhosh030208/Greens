@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="Signup.css">
+</head>
+<body class="bg">
+        <h1 class="si">Sign Up</h1>
+        <label class="fn">First Name: </label>
+        <input class="fni" type="text" id="fni"/><br/>
+        <label class="ln">Last Name: </label>
+        <input class="lni" type="text" id="lni"/></br>
+        <label class="un">Username: </label>
+        <input class="uni" type="text" id="uni"/></br>
+        <label class="pw">Password: </label>
+        <input class="pwi" type="password" id="pwi"/></br>    
+        <button class="button" onclick="handlesignup()">SIGNUP</button>
+
+    <script>
+            function handlesignup(){
+            let firstname = document.getElementById("fni").value
+            let lastname = document.getElementById("lni").value
+            let username = document.getElementById("uni").value
+            let password = document.getElementById("pwi").value
+            
+
+            if(firstname == "" || lastname == "" || username == "" || password == ""){
+                alert("Please fill all the details")
+            }else{
+                localStorage.setItem("user", username)
+                localStorage.setItem("pass", password)
+                alert("Signup Successfull")
+                window.location.href = "Login.html"
+            }
+        }
+    </script>
+    
+</body>
+</html>

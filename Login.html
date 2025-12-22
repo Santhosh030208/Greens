@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Webpage</title>
+        <link rel="stylesheet" href="Login.css"/>
+    </head>
+
+    <body>
+
+        <div class="body">
+            <h1 class="log">Login Page</h1>
+            <div class="user">
+            <h1>Username: </h1><input class="uni" type="text" id="uni"></div>
+            <div class="pass">
+            <h1>Password: </h1><input class="pwi" type="pass" id="pwi"></div>
+            <button onclick="handlelogin()">LOGIN</button>
+        </div>
+
+
+        <!-- <h1>Hello World</h1>
+        <h2>Hello World</h2>
+
+        <label>Hello World</label><br/>
+        <span>Hello World</span>
+        <p>Hello World Hello World Hello World <br/> Hello World Hello World Hello World</p> -->
+
+
+        <!-- <a href="Hello.html">
+            <button>Login</button>
+        </a> -->
+
+        <!-- <input type="text"/>
+        <input type="password"/>
+        <input type="email"/>
+        <input type="checkbox"/>
+        <input type="radio"/>
+        <input type="number"/><br/>
+
+        
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d971.4214816468154!2d80.2083907!3d13.1190722!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526556d79ec255%3A0x592bd3b0284849ea!2sGreen%20tree%20cafeteria!5e0!3m2!1sen!2sin!4v1764826466730!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/hbK5C_DxiKk?si=riuHfwgZfkB0EBXR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <img src="./Images/images.jpeg" alt="Gojo Satoru"/>
+        <img src="./Images/65dafb49fed4ff91da4f32dfa8a6db7c.jpg" alt="Ryomen Sukuna"/>
+        <img src="./Images/81NmbvP1CeL.jpg" alt="Eremika"/> -->
+        <script>
+
+            function handlelogin(){
+                let username = document.getElementById("uni").value
+                let password = document.getElementById("pwi").value
+
+                let olduser = localStorage.getItem("user")
+                let oldpass = localStorage.getItem("pass")
+
+                if(username==olduser && password==oldpass){
+                    alert("Login is Succesfull")
+                    window.location.href = "Home.html"
+                }else{
+                    alert("Login Unsuccessfull")
+                }
+            }
+
+
+            
+            //let a=10
+            //let b=20.5
+            //let c=true / false
+            //let d="Yoyo"
+            
+            // let a = 12
+            // let age = 18
+            // let year = 2022
+
+            // let amod = a%2
+            // if (amod == 0){
+            //     console.log("It is Even");
+            // }else{console.log("It is Odd");
+            // }
+
+            // if(age >= 18){
+            //     console.log("Yes, He can vote");
+            // }else{console.log("No, He can't vote");
+            // }
+
+            // if(year%4 == 0){console.log("It is a leap year");
+            // }else{console.log("It is not a leap year");
+            // }
+
+
+            // }
+            // let b = 100
+            // let c = 500
+            // let d = 30
+            // let e = 00
+
+            // if(a>b && a>c && a>d && a>e){
+            //     console.log("A is the Greatest");
+            //     }
+            // else if(b>a && b>c && b>d && b>e){
+            //     console.log("B is the Greatest");
+            //     }
+            // else if(c>a && c>b && c>d && c>e){
+            //     console.log("C is the Greatest");
+            //     }
+            // else if(d>a && d>b && d>c && d>e){
+            //     console.log("D is the Greatest");
+            // }
+            // else{
+            //     console.log("E is the Greatest");
+            // }
+
+            // if(a<b && a<c && a<d && a<e){
+            //     console.log("A is the Smallest");
+            // }
+            // else if(b<a && b<c && b<d && b<e){
+            //     console.log("B is the Smallest");
+            //     }
+            // else if(c<a && c<b && c<d && c<e){
+            //     console.log("C is the Smallest");
+            //     }
+            // else if(d<a && d<b && d<c && d<e){
+            //     console.log("D is the Smallest");
+            // }
+            // else{
+            //     console.log("E is the Smallest");
+            // }
+
+            // let add = a+b
+            // console.log(add, "add");
+            
+            // let sub = a-b
+            // console.log(sub, "sub");
+
+            // let mul = a*b
+            // console.log(mul, "mul");
+
+            // let div = a/b
+            // console.log(div, "div");
+
+            // let mod = a%b
+            // console.log(mod, "mod");
+
+            // let pow = a**b
+            // console.log(pow, "pow");
+            
+            
+        </script>
+    </body>
+</html>
+
+<!-- && ---- both sides should be true       true && true
+|| ---- any one side should be true     true || false
+!  ---- opposite of &&                  true ! true -->

@@ -1,0 +1,54 @@
+.bg{
+    background-color: peachpuff;
+}
+
+.si{
+    margin-top: 200px;
+    margin-left: 44%;
+}
+
+.fn{
+    font-size: 30px;
+    margin-left: 36%;
+}
+
+.fni{
+    margin-top: 1%;
+}
+
+.ln{
+    font-size: 30px;
+    margin-left: 36%;    
+}
+
+.lni{
+    margin-top: 10px;
+    margin-left: 3px;
+}
+
+.un{
+    font-size: 30px;
+    margin-left: 36%;
+}
+
+.uni{
+    margin-top: 10px;
+    margin-left: 12.5px;
+}
+
+.pw{
+    font-size: 30px;
+    margin-left: 36%;
+}
+
+.pwi{
+    margin-left: 19px;
+    margin-top: 10px;
+}
+
+.button{
+    font-size: 20px;
+    margin-left: 45%;
+    margin-top: 20px;
+    background-color: aqua;
+}
